@@ -32,12 +32,12 @@ wait_time = 4.0
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -40.0
+offset_left = -72.0
 offset_top = -56.0
-offset_right = 109.0
+offset_right = 95.0
 offset_bottom = -33.0
 grow_horizontal = 2
-text = "Abrir/Cerrar tienda"
+text = "E- Abrir/Cerrar tienda"
 
 [connection signal="body_entered" from="InteractionRange" to="." method="_on_interaction_range_body_entered"]
 [connection signal="body_exited" from="InteractionRange" to="." method="_on_interaction_range_body_exited"]

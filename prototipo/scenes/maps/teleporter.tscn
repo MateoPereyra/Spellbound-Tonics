@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://cbnf0f2oe8t7r" path="res://scripts/teleporter.gd" id="1_ka7gx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7me2p"]
-size = Vector2(128, 34)
+size = Vector2(64, 34)
 
-[node name="Teleporter" type="Area2D" unique_id=81992949]
+[node name="Teleporter" type="Area2D" unique_id=81992949 groups=["Teleporters"]]
 collision_layer = 0
 script = ExtResource("1_ka7gx")
 

@@ -45,11 +45,11 @@ offset_right = 0.15588379
 offset_bottom = 0.026000977
 
 [node name="Label" type="Label" parent="." unique_id=1284554786]
-offset_left = -57.0
-offset_top = -92.0
-offset_right = 59.0
-offset_bottom = -69.0
-text = "Crear Pociones"
+offset_left = -68.0
+offset_top = -75.0
+offset_right = 70.0
+offset_bottom = -52.0
+text = "E - Crear Pociones"
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

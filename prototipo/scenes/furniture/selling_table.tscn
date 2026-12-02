@@ -55,11 +55,11 @@ offset_right = -16.0
 offset_bottom = -12.0
 
 [node name="Label" type="Label" parent="." unique_id=1431574464]
-offset_left = -66.0
-offset_top = -96.0
-offset_right = 66.0
-offset_bottom = -73.0
-text = "Colocar Pociones"
+offset_left = -75.0
+offset_top = -77.0
+offset_right = 79.0
+offset_bottom = -54.0
+text = "E - Colocar Pociones"
 
 [connection signal="body_entered" from="InteractionRange" to="." method="_on_interaction_range_body_entered"]
 [connection signal="body_exited" from="InteractionRange" to="." method="_on_interaction_range_body_exited"]

@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://d3kx0tlmgbfr" path="res://scenes/spells/thunder.tscn" id="3_42xdb"]
 [ext_resource type="PackedScene" uid="uid://uuqcna1vfcpo" path="res://scenes/UI/inventory.tscn" id="3_oq8bg"]
 [ext_resource type="Script" uid="uid://cgvbntexavbh0" path="res://scripts/inventory.gd" id="4_4416i"]
+[ext_resource type="PackedScene" uid="uid://bwfu4tmb6ntng" path="res://scenes/spells/magma_floor.tscn" id="4_u50n2"]
 [ext_resource type="PackedScene" uid="uid://htumswihblal" path="res://scenes/UI/affection_menu.tscn" id="6_8iyso"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7me2p"]
@@ -27,7 +28,7 @@ motion_mode = 1
 script = ExtResource("1_8cm81")
 speed = 250
 pick_speed = 450
-available_spells = Array[PackedScene]([ExtResource("2_kjmvp"), ExtResource("3_42xdb")])
+available_spells = Array[PackedScene]([ExtResource("2_kjmvp"), ExtResource("3_42xdb"), ExtResource("4_u50n2")])
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1532048808]
 texture = ExtResource("1_pmplf")

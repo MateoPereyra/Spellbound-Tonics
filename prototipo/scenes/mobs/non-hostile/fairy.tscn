@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://drbj7btma2hc6"]
+
+[ext_resource type="Script" uid="uid://darb8jnmq7sru" path="res://scripts/fairy.gd" id="1_fd1fr"]
+[ext_resource type="Texture2D" uid="uid://2rmqt2u8nmeq" path="res://assets/Fairy/Fairy 3.png" id="2_54tho"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rawyl"]
+atlas = ExtResource("2_54tho")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mm0xe"]
+atlas = ExtResource("2_54tho")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iruk1"]
+atlas = ExtResource("2_54tho")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0k33m"]
+atlas = ExtResource("2_54tho")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ts4w"]
+atlas = ExtResource("2_54tho")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mfoxq"]
+atlas = ExtResource("2_54tho")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d41vv"]
+atlas = ExtResource("2_54tho")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fj5r"]
+atlas = ExtResource("2_54tho")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7me2p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rawyl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mm0xe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iruk1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0k33m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ts4w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mfoxq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d41vv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6fj5r")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 12.5
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_c6ep4"]
+radius = 8.0
+
+[sub_resource type="Gradient" id="Gradient_fd1fr"]
+offsets = PackedFloat32Array(0.22427984, 0.7222222)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7me2p"]
+gradient = SubResource("Gradient_fd1fr")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[node name="Fairy" type="CharacterBody2D" unique_id=487380181]
+script = ExtResource("1_fd1fr")
+velocidad = 75
+rango = 150
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=491682233]
+sprite_frames = SubResource("SpriteFrames_7me2p")
+animation = &"idle"
+autoplay = "idle"
+frame = 1
+frame_progress = 0.9737364
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=721626775]
+visible = false
+position = Vector2(2, 1)
+shape = SubResource("CapsuleShape2D_c6ep4")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=876730308]
+color = Color(0.32156864, 0.105882354, 0.5294118, 1)
+energy = 1.5
+texture = SubResource("GradientTexture2D_7me2p")

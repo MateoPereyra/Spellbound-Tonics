@@ -21,12 +21,12 @@ func _physics_process(delta: float) -> void:
 	global_position += direction * speed * delta
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.is_in_group("Enemy"):
+	if body.is_in_group("Enemy") and not is_finished:
 		hit(body)
-		call_deferred("queue_free")
+		finish(audio)
 
 func hit(target: Node2D):
 	target.take_damage(damage)
 
 func _on_timer_timeout() -> void:
-	queue_free()
+	finish(audio)

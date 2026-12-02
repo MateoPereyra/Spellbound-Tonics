@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cp17mixuhn3ar"]
+
+[ext_resource type="Texture2D" uid="uid://bikhrxrxccsbg" path="res://assets/World/Stylized_Top-Down_House (Pixel Art Asset).png" id="1_87c0h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7me2p"]
+size = Vector2(82, 89)
+
+[node name="House" type="StaticBody2D" unique_id=449353929]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1217712812]
+texture = ExtResource("1_87c0h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1400303204]
+position = Vector2(0, 20.5)
+shape = SubResource("RectangleShape2D_7me2p")
